@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "CHANGE_WITH_PEROSNAL",
+    "project_id": "cd-user-baddies",
+    "storage_bucket": "cd-user-baddies.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:CHANGE_WITH_PEROSNAL:android:c87b936aa8f473cfc34df5",
+        "android_client_info": {
+          "package_name": "com.example.bizreach"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "CHANGE_WITH_PEROSNAL-1eol51mag25qg5883eqfailbt8l5eaut.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "REMOVED_GOOGLE_API_KEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "CHANGE_WITH_PEROSNAL-1eol51mag25qg5883eqfailbt8l5eaut.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "CHANGE_WITH_PEROSNAL-b6u4dm6d9t1066t8ten2rhnsaugqm22h.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.bizreach"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
