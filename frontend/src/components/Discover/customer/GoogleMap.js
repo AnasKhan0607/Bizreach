@@ -156,7 +156,7 @@ export class GoogleMapContainer extends Component {
   
 }
 export default GoogleApiWrapper({
-  apiKey: ('CHANGE_WITH_PEROSNAL')
+  apiKey: ('REMOVED_GOOGLE_API_KEY')
 })(GoogleMapContainer)
 
 
