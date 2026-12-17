@@ -31,7 +31,7 @@ import { backendUrl } from '../../config';
 const Post = () => {
   const { Configuration, OpenAIApi } = require("openai");
   const configuration = new Configuration({
-    apiKey: "REMOVED_OPENAI_KEY",
+    apiKey: process.env.REACT_APP_OPENAI_API_KEY,
   });
   const openai = new OpenAIApi(configuration);
   const toast = useToast(); // Add this to display the toast notifications
@@ -74,7 +74,7 @@ const Post = () => {
     }
     try {
       // Fetch coordinates from the location
-      fetch("https://maps.googleapis.com/maps/api/geocode/json?address=" + postalCode + '&key=REMOVED_GOOGLE_API_KEY')
+      fetch("https://maps.googleapis.com/maps/api/geocode/json?address=" + postalCode + '&key=' + process.env.REACT_APP_GOOGLE_MAPS_API_KEY)
         .then(response => response.json())
         .then(async data => {
           console.log(data)

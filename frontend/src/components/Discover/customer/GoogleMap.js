@@ -156,7 +156,7 @@ export class GoogleMapContainer extends Component {
   
 }
 export default GoogleApiWrapper({
-  apiKey: ('REMOVED_GOOGLE_API_KEY')
+  apiKey: process.env.REACT_APP_GOOGLE_MAPS_API_KEY
 })(GoogleMapContainer)
 
 
